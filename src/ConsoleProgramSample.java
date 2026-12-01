@@ -8,7 +8,19 @@ public class ConsoleProgramSample extends ConsoleProgram {
         //        char // character simbolo
         //        boolean // true / false
         //        String //teqsti
-        println(3 ^ 9);
 
     }
+
+
+    //    public void run() {
+    //        setFont("-20");
+    //        try (BufferedReader reader = new BufferedReader(new FileReader("src/ConsoleProgramSample.java"))) {
+    //            String line;
+    //            while ((line = reader.readLine()) != null) {
+    //                println(line);
+    //            }
+    //        } catch (IOException e) {
+    //            e.printStackTrace();
+    //        }
+    //    }
 }
