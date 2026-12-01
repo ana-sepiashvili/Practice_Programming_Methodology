@@ -1,10 +1,6 @@
 import acm.program.ConsoleProgram;
 
 public class Problem58 extends ConsoleProgram {
-    public void run() {
-
-    }
-
     private boolean isMagicMatrix(int[][] matrix) {
         if (matrix.length != matrix[0].length) {
             return false;
